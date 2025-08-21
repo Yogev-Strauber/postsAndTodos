@@ -1,0 +1,22 @@
+.loader {
+    --loader-color: #3498db;
+
+    border: 8px solid #f3f3f3; 
+    border-top: 8px solid var(--loader-color); 
+    border-right: 8px solid var(--loader-color);
+    border-bottom: 8px solid var(--loader-color);
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    animation: spin .9s linear infinite;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 9999;
+}
+  
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+} 

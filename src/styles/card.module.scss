@@ -1,0 +1,30 @@
+.cardComponent {
+    margin: 2em auto 0 auto;
+    padding: .4em;
+    width: 35em;
+}
+
+.red {
+    border: 3px solid red;
+}
+
+.green {
+    border: 3px solid green;
+}
+
+.right {
+    display: flex;
+    gap: 1em;
+    width: 66.67%;
+    justify-content: flex-end;
+}
+
+.left {
+    width: 33.33%;
+    display: flex;
+    justify-content: flex-start;
+}
+
+.selected {
+    background: #f8cbad;
+} 

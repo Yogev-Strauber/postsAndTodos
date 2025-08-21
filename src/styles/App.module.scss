@@ -1,0 +1,25 @@
+.app {
+    display: flex;
+    width: 100vw;
+    height: 100vh;
+}
+
+.usersContainer {
+    width: 50%;
+    padding: 1em;
+    border: 2px solid #148810;
+    box-shadow: 0 0 10px rgba(139, 0, 139, 0.3);
+    border-radius: 15px;
+    overflow: auto;
+}
+
+.postAndTodosContainer {
+    width: 27vw;
+    padding: 1em;
+} 
+
+.mainControllersContainer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}

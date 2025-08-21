@@ -1,0 +1,65 @@
+.todosSection,
+.postSection
+{
+    width: 25vw;
+    height: 29vh;
+    padding: 1em;
+    border: 2px solid #000000;
+    overflow: auto;
+}
+
+.todosHeader,
+.postHeader{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1em;
+    padding-bottom: 0.5em;
+    border-bottom: 1px solid #ccc;
+}
+
+.todoItem,
+.postItem {
+    border: 2px solid #7b40a7;
+    margin-top: 1em;
+    padding: 1em;
+}
+
+.todoStatus {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 0.5em;
+}
+
+.newTodoSection
+{
+    width: 25vw;
+    height: 10vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.label{
+    margin-right: 1em
+}
+        
+.newTodoContainer,
+.newPostContainer{
+    border: 2px solid black;
+    padding: 0.5em;
+}
+
+.fieldRow{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 1em;
+    width: 20vw;
+}
+
+.bodyInput{
+    height: 2vh;
+    width: 12.75vw;
+}
